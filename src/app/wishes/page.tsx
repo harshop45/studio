@@ -1,4 +1,4 @@
-import WishForm from "@/components/wish-form";
+
 import WishList from "@/components/wish-list";
 import Link from "next/link";
 import { ChevronLeft } from "lucide-react";
@@ -22,15 +22,8 @@ export default function WishesPage() {
           </p>
         </div>
         
-        <div className="grid grid-cols-1 lg:grid-cols-3 gap-12">
-          <div className="lg:col-span-2">
-             <WishList />
-          </div>
-          <div>
-            <div className="sticky top-8">
-              <WishForm />
-            </div>
-          </div>
+        <div className="max-w-2xl mx-auto">
+          <WishList />
         </div>
       </main>
        <footer className="bg-primary/90 text-primary-foreground/80 py-6 mt-12">

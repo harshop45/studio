@@ -97,7 +97,7 @@ export default function Home() {
               </div>
               <h2 className="text-3xl font-headline text-primary-foreground text-center mb-4">Wishes Timeline</h2>
               <p className="text-lg text-muted-foreground mb-6">
-                See all the lovely messages from your friends and family, and leave your own special wish for Meehu.
+                See all the lovely messages from your friends and family for Meehu.
               </p>
               <Link href="/wishes" className="inline-flex items-center justify-center rounded-md bg-primary px-8 py-3 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2">
                 View Wishes

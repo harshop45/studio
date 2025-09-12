@@ -1,8 +1,11 @@
 
+
 import BirthdayCountdown from '@/components/birthday-countdown';
 import Sparkles from '@/components/sparkles';
-import { Cake, Gift, Heart } from 'lucide-react';
+import { Cake, Gift, Heart, MessageSquare, GalleryHorizontal } from 'lucide-react';
 import Image from 'next/image';
+import Link from 'next/link';
+import PhotoGallery from '@/components/photo-gallery';
 
 export default function Home() {
   return (
@@ -71,6 +74,38 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <section className="w-full py-12 md:py-20 animate-in fade-in zoom-in-95 duration-1000 ease-in-out delay-700">
+          <div className="container mx-auto px-4 md:px-6">
+            <div className="max-w-5xl mx-auto">
+              <div className="flex justify-center mb-8">
+                <div className="flex items-center gap-2">
+                  <GalleryHorizontal className="w-10 h-10 text-accent" />
+                  <h2 className="text-3xl font-headline text-primary-foreground text-center">Photo Memories</h2>
+                </div>
+              </div>
+              <PhotoGallery />
+            </div>
+          </div>
+        </section>
+
+        <section className="w-full py-12 md:py-20 animate-in fade-in zoom-in-95 duration-1000 ease-in-out delay-800">
+          <div className="container mx-auto px-4 md:px-6 text-center">
+            <div className="max-w-3xl mx-auto bg-card/80 p-8 rounded-xl shadow-lg border border-primary/20 backdrop-blur-sm">
+              <div className="flex justify-center mb-4">
+                <MessageSquare className="w-10 h-10 text-accent" />
+              </div>
+              <h2 className="text-3xl font-headline text-primary-foreground text-center mb-4">Wishes Timeline</h2>
+              <p className="text-lg text-muted-foreground mb-6">
+                See all the lovely messages from your friends and family, and leave your own special wish for Meehu.
+              </p>
+              <Link href="/wishes" className="inline-flex items-center justify-center rounded-md bg-primary px-8 py-3 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2">
+                View Wishes
+              </p>
+            </div>
+          </div>
+        </section>
+
       </main>
 
       <footer className="bg-primary/90 text-primary-foreground/80 py-6 mt-12 z-10">

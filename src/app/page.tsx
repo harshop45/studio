@@ -1,17 +1,5 @@
 import BirthdayCountdown from '@/components/birthday-countdown';
-import WishForm from '@/components/wish-form';
-import WishList from '@/components/wish-list';
-import { Gift, Heart, Cake } from 'lucide-react';
-
-const Section = ({ title, icon, children }: { title: string, icon: React.ReactNode, children: React.ReactNode }) => (
-  <section className="w-full max-w-5xl mx-auto py-12 px-4 md:px-6">
-    <div className="flex items-center gap-4 mb-8">
-      <div className="text-primary">{icon}</div>
-      <h2 className="text-3xl md:text-4xl font-headline text-primary-foreground tracking-wide">{title}</h2>
-    </div>
-    {children}
-  </section>
-);
+import { Cake } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -34,19 +22,9 @@ export default function Home() {
         <div className="-mt-16 z-10 relative">
           <BirthdayCountdown />
         </div>
-
-        <Section title="Send Your Wish" icon={<Heart className="w-8 h-8" />}>
-          <WishForm />
-        </Section>
-
-        <div className="bg-secondary/50">
-          <Section title="Wishes from Friends" icon={<Gift className="w-8 h-8" />}>
-            <WishList />
-          </Section>
-        </div>
       </main>
 
-      <footer className="bg-primary/90 text-primary-foreground/80 py-6">
+      <footer className="bg-primary/90 text-primary-foreground/80 py-6 mt-12">
         <div className="container mx-auto px-4 md:px-6 text-center">
           <p className="text-sm">Made with ❤️ for our dear friend Meehu</p>
         </div>

@@ -3,6 +3,7 @@
 
 import { useState, useEffect } from "react";
 import { Card } from "@/components/ui/card";
+import Confetti from "@/components/confetti";
 
 const TimeCard = ({ value, label }: { value: number; label: string }) => (
   <div className="flex flex-col items-center">
@@ -28,10 +29,11 @@ export default function BirthdayCountdown() {
     hours: number;
     minutes: number;
     seconds: number;
-  }>({ days: 0, hours: 0, minutes: 29, seconds: 0 });
+  }>({ days: 0, hours: 0, minutes: 0, seconds: 0 });
 
   useEffect(() => {
-    const birthdayTime = new Date(new Date().getTime() + 29 * 60 * 1000);
+    // Set birthday to a moment in the very near future to start the confetti
+    const birthdayTime = new Date(new Date().getTime() + 100);
     setTargetDate(birthdayTime);
   }, []);
 
@@ -70,7 +72,7 @@ export default function BirthdayCountdown() {
         <div className="grid grid-cols-4 gap-2 md:gap-4">
             <TimeCard value={0} label="Days" />
             <TimeCard value={0} label="Hours" />
-            <TimeCard value={29} label="Minutes" />
+            <TimeCard value={0} label="Minutes" />
             <TimeCard value={0} label="Seconds" />
         </div>
       </div>
@@ -80,6 +82,7 @@ export default function BirthdayCountdown() {
   if (!timeLeft.days && !timeLeft.hours && !timeLeft.minutes && !timeLeft.seconds) {
     return (
         <div className="text-center p-4">
+            <Confetti />
             <h3 className="text-3xl font-headline text-accent">Happy Birthday, Meehu!</h3>
         </div>
     )
@@ -96,3 +99,4 @@ export default function BirthdayCountdown() {
     </div>
   );
 }
+

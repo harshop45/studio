@@ -7,23 +7,23 @@ export default function Home() {
       <main className="flex-1">
         <section className="w-full pt-20 pb-12 md:pt-28 md:pb-20 bg-gradient-to-b from-background to-secondary/50">
           <div className="container mx-auto px-4 md:px-6 text-center">
-            <div className="flex justify-center mb-4">
+            <div className="flex justify-center mb-4 animate-in fade-in zoom-in duration-1000">
               <Cake className="w-16 h-16 text-accent" />
             </div>
-            <h1 className="text-5xl md:text-7xl font-headline text-primary-foreground tracking-tighter mb-4">
+            <h1 className="text-5xl md:text-7xl font-headline text-primary-foreground tracking-tighter mb-4 animate-in fade-in slide-in-from-top-12 duration-700 ease-in-out">
               Happy Birthday, Meehu!
             </h1>
-            <p className="max-w-2xl mx-auto text-muted-foreground md:text-xl">
+            <p className="max-w-2xl mx-auto text-muted-foreground md:text-xl animate-in fade-in slide-in-from-top-16 duration-900 ease-in-out">
               Counting down the moments to your special day.
             </p>
           </div>
         </section>
         
-        <div className="-mt-16 z-10 relative">
+        <div className="-mt-16 z-10 relative animate-in fade-in slide-in-from-bottom-20 duration-1000 ease-in-out">
           <BirthdayCountdown />
         </div>
 
-        <section className="w-full py-12 md:py-20">
+        <section className="w-full py-12 md:py-20 animate-in fade-in zoom-in-95 duration-1000 ease-in-out delay-500">
           <div className="container mx-auto px-4 md:px-6">
             <div className="max-w-3xl mx-auto bg-card/80 p-8 rounded-xl shadow-lg border border-primary/20 backdrop-blur-sm">
               <div className="flex justify-center mb-4">

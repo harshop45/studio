@@ -4,36 +4,6 @@
 import { useState, useEffect } from "react";
 import { Card } from "@/components/ui/card";
 
-const MEEHU_BIRTHDAY_MONTH = 7; // August is month 7 (0-indexed: Jan=0)
-const MEEHU_BIRTHDAY_DAY = 1;
-
-const calculateTimeLeft = () => {
-  const now = new Date();
-  const year = now.getFullYear();
-  let nextBirthday = new Date(year, MEEHU_BIRTHDAY_MONTH, MEEHU_BIRTHDAY_DAY);
-
-  if (now > nextBirthday) {
-    nextBirthday = new Date(year + 1, MEEHU_BIRTHDAY_MONTH, MEEHU_BIRTHDAY_DAY);
-  }
-
-  const difference = nextBirthday.getTime() - now.getTime();
-
-  let timeLeft = {};
-
-  if (difference > 0) {
-    timeLeft = {
-      days: Math.floor(difference / (1000 * 60 * 60 * 24)),
-      hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
-      minutes: Math.floor((difference / 1000 / 60) % 60),
-      seconds: Math.floor((difference / 1000) % 60),
-    };
-  } else {
-    timeLeft = { days: 0, hours: 0, minutes: 0, seconds: 0 };
-  }
-
-  return timeLeft;
-};
-
 const TimeCard = ({ value, label }: { value: number; label: string }) => (
   <div className="flex flex-col items-center">
     <Card className="p-4 md:p-6 rounded-xl shadow-lg bg-card/80 backdrop-blur-sm border-primary/20">
@@ -52,32 +22,55 @@ const TimeCard = ({ value, label }: { value: number; label: string }) => (
 
 
 export default function BirthdayCountdown() {
+  const [targetDate, setTargetDate] = useState<Date | null>(null);
   const [timeLeft, setTimeLeft] = useState<{
-    days?: number;
-    hours?: number;
-    minutes?: number;
-    seconds?: number;
-  }>({});
-  const [isClient, setIsClient] = useState(false);
-  
+    days: number;
+    hours: number;
+    minutes: number;
+    seconds: number;
+  }>({ days: 0, hours: 0, minutes: 29, seconds: 0 });
+
   useEffect(() => {
-    setIsClient(true);
+    const birthdayTime = new Date(new Date().getTime() + 29 * 60 * 1000);
+    setTargetDate(birthdayTime);
+  }, []);
+
+  useEffect(() => {
+    if (!targetDate) return;
+
+    const calculateTimeLeft = () => {
+      const now = new Date();
+      const difference = targetDate.getTime() - now.getTime();
+
+      if (difference > 0) {
+        return {
+          days: Math.floor(difference / (1000 * 60 * 60 * 24)),
+          hours: Math.floor((difference / (1000 * 60 * 60)) % 24),
+          minutes: Math.floor((difference / 1000 / 60) % 60),
+          seconds: Math.floor((difference / 1000) % 60),
+        };
+      }
+      return { days: 0, hours: 0, minutes: 0, seconds: 0 };
+    };
+    
     setTimeLeft(calculateTimeLeft());
+
     const timer = setInterval(() => {
       setTimeLeft(calculateTimeLeft());
     }, 1000);
 
     return () => clearInterval(timer);
-  }, []);
+  }, [targetDate]);
 
-  if (!isClient) {
+
+  if (!targetDate) {
     // Render a placeholder on the server to avoid hydration mismatch
     return (
       <div className="w-full max-w-2xl mx-auto p-4">
-        <div className="grid grid-cols-4 gap-2 md:gap-4 animate-pulse">
+        <div className="grid grid-cols-4 gap-2 md:gap-4">
             <TimeCard value={0} label="Days" />
             <TimeCard value={0} label="Hours" />
-            <TimeCard value={0} label="Minutes" />
+            <TimeCard value={29} label="Minutes" />
             <TimeCard value={0} label="Seconds" />
         </div>
       </div>
@@ -95,10 +88,10 @@ export default function BirthdayCountdown() {
   return (
     <div className="w-full max-w-2xl mx-auto p-4">
       <div className="grid grid-cols-4 gap-2 md:gap-4">
-        <TimeCard value={timeLeft.days || 0} label="Days" />
-        <TimeCard value={timeLeft.hours || 0} label="Hours" />
-        <TimeCard value={timeLeft.minutes || 0} label="Minutes" />
-        <TimeCard value={timeLeft.seconds || 0} label="Seconds" />
+        <TimeCard value={timeLeft.days} label="Days" />
+        <TimeCard value={timeLeft.hours} label="Hours" />
+        <TimeCard value={timeLeft.minutes} label="Minutes" />
+        <TimeCard value={timeLeft.seconds} label="Seconds" />
       </div>
     </div>
   );

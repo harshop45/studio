@@ -34,32 +34,6 @@ export default function Home() {
           <div className="container mx-auto px-4 md:px-6">
             <div className="max-w-3xl mx-auto bg-card/80 p-8 rounded-xl shadow-lg border border-primary/20 backdrop-blur-sm">
               <div className="flex justify-center mb-4">
-                <Gift className="w-10 h-10 text-accent" />
-              </div>
-              <h2 className="text-3xl font-headline text-primary-foreground text-center mb-4">A Birthday Wish</h2>
-              <div className="text-lg text-center text-muted-foreground space-y-6">
-                <div className="flex justify-center">
-                    <Image 
-                        src="https://picsum.photos/seed/birthday-wish/400/400" 
-                        alt="A special birthday moment"
-                        width={400}
-                        height={400}
-                        data-ai-hint="happy birthday"
-                        className="rounded-lg shadow-lg"
-                    />
-                </div>
-                <p>
-                  Wishing you a day filled with love, joy, and everything beautiful. Happy Birthday, Meehu!
-                </p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="w-full py-12 md:py-20 animate-in fade-in zoom-in-95 duration-1000 ease-in-out delay-500">
-          <div className="container mx-auto px-4 md:px-6">
-            <div className="max-w-3xl mx-auto bg-card/80 p-8 rounded-xl shadow-lg border border-primary/20 backdrop-blur-sm">
-              <div className="flex justify-center mb-4">
                 <Heart className="w-10 h-10 text-accent" />
               </div>
               <h2 className="text-3xl font-headline text-primary-foreground text-center mb-4">A Message from Your Teacher</h2>

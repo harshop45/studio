@@ -2,10 +2,8 @@
 
 import BirthdayCountdown from '@/components/birthday-countdown';
 import Sparkles from '@/components/sparkles';
-import { Cake, Gift, Heart, MessageSquare, GalleryHorizontal } from 'lucide-react';
-import Image from 'next/image';
+import { Cake, Heart, MessageSquare } from 'lucide-react';
 import Link from 'next/link';
-import PhotoGallery from '@/components/photo-gallery';
 
 export default function Home() {
   return (
@@ -45,20 +43,6 @@ export default function Home() {
                   You are more than just a student; you are a wonderful friend. Keep shining, Meehu!
                 </p>
               </div>
-            </div>
-          </div>
-        </section>
-
-        <section className="w-full py-12 md:py-20 animate-in fade-in zoom-in-95 duration-1000 ease-in-out delay-700">
-          <div className="container mx-auto px-4 md:px-6">
-            <div className="max-w-5xl mx-auto">
-              <div className="flex justify-center mb-8">
-                <div className="flex items-center gap-2">
-                  <GalleryHorizontal className="w-10 h-10 text-accent" />
-                  <h2 className="text-3xl font-headline text-primary-foreground text-center">Photo Memories</h2>
-                </div>
-              </div>
-              <PhotoGallery />
             </div>
           </div>
         </section>

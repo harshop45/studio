@@ -2,6 +2,8 @@
 import WishList from "@/components/wish-list";
 import Link from "next/link";
 import { ChevronLeft } from "lucide-react";
+import PhotoUpload from "@/components/photo-upload";
+import { Separator } from "@/components/ui/separator";
 
 export default function WishesPage() {
   return (
@@ -24,6 +26,8 @@ export default function WishesPage() {
         
         <div className="max-w-2xl mx-auto">
           <WishList />
+          <Separator className="my-8" />
+          <PhotoUpload />
         </div>
       </main>
        <footer className="bg-primary/90 text-primary-foreground/80 py-6 mt-12">

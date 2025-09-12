@@ -39,10 +39,6 @@ export default function Home() {
                 </p>
                 <div className="flex justify-center">
                    <audio controls autoPlay loop>
-                      {/* 
-                        Please replace this with your own audio file.
-                        For example: <source src="/happy-birthday.mp3" type="audio/mpeg" />
-                      */}
                     </audio>
                 </div>
               </div>

@@ -4,10 +4,10 @@ import { Cake, Heart } from 'lucide-react';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-[100dvh] bg-background relative overflow-hidden">
+    <div className="flex flex-col min-h-[100dvh] bg-gradient-to-b from-background to-secondary/20 relative overflow-hidden">
       <Sparkles />
       <main className="flex-1 z-10">
-        <section className="w-full pt-20 pb-12 md:pt-28 md:pb-20 bg-gradient-to-b from-background to-secondary/50">
+        <section className="w-full pt-20 pb-12 md:pt-28 md:pb-20">
           <div className="container mx-auto px-4 md:px-6 text-center">
             <div className="flex justify-center mb-4 animate-in fade-in zoom-in duration-1000">
               <Cake className="w-16 h-16 text-accent" />

@@ -1,10 +1,12 @@
 import BirthdayCountdown from '@/components/birthday-countdown';
+import Sparkles from '@/components/sparkles';
 import { Cake, Heart } from 'lucide-react';
 
 export default function Home() {
   return (
-    <div className="flex flex-col min-h-[100dvh] bg-background">
-      <main className="flex-1">
+    <div className="flex flex-col min-h-[100dvh] bg-background relative overflow-hidden">
+      <Sparkles />
+      <main className="flex-1 z-10">
         <section className="w-full pt-20 pb-12 md:pt-28 md:pb-20 bg-gradient-to-b from-background to-secondary/50">
           <div className="container mx-auto px-4 md:px-6 text-center">
             <div className="flex justify-center mb-4 animate-in fade-in zoom-in duration-1000">
@@ -43,7 +45,7 @@ export default function Home() {
         </section>
       </main>
 
-      <footer className="bg-primary/90 text-primary-foreground/80 py-6 mt-12">
+      <footer className="bg-primary/90 text-primary-foreground/80 py-6 mt-12 z-10">
         <div className="container mx-auto px-4 md:px-6 text-center">
           <p className="text-sm">Made with ❤️ for our dear friend Meehu</p>
         </div>

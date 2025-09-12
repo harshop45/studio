@@ -12,7 +12,7 @@ export default function Home() {
             <div className="flex justify-center mb-4 animate-in fade-in zoom-in duration-1000">
               <Cake className="w-16 h-16 text-accent" />
             </div>
-            <h1 className="text-5xl md:text-7xl font-headline text-primary-foreground tracking-tighter mb-4 animate-in fade-in slide-in-from-top-12 duration-700 ease-in-out">
+            <h1 className="text-5xl md:text-7xl font-headline tracking-tighter mb-4 animate-in fade-in slide-in-from-top-12 duration-700 ease-in-out bg-gradient-to-r from-primary to-accent text-transparent bg-clip-text">
               Happy Birthday, Meehu!
             </h1>
             <p className="max-w-2xl mx-auto text-muted-foreground md:text-xl animate-in fade-in slide-in-from-top-16 duration-900 ease-in-out">

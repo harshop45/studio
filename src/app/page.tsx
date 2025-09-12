@@ -101,11 +101,10 @@ export default function Home() {
               </p>
               <Link href="/wishes" className="inline-flex items-center justify-center rounded-md bg-primary px-8 py-3 text-sm font-medium text-primary-foreground shadow transition-colors hover:bg-primary/90 focus:outline-none focus:ring-2 focus:ring-ring focus:ring-offset-2">
                 View Wishes
-              </p>
+              </Link>
             </div>
           </div>
         </section>
-
       </main>
 
       <footer className="bg-primary/90 text-primary-foreground/80 py-6 mt-12 z-10">

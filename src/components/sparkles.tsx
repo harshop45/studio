@@ -10,10 +10,10 @@ const generateSparkle = () => {
     style: {
       top: `${Math.random() * 100}%`,
       left: `${Math.random() * 100}%`,
-      width: `${Math.random() * 3 + 1}px`,
-      height: `${Math.random() * 3 + 1}px`,
+      width: `${Math.random() * 4 + 2}px`,
+      height: `${Math.random() * 4 + 2}px`,
       animationDelay: `${Math.random() * 2}s`,
-      animationDuration: `${Math.random() * 1.5 + 0.5}s`,
+      animationDuration: `${Math.random() * 2 + 1}s`,
     },
   };
 };
@@ -25,9 +25,9 @@ const Sparkles = () => {
     const interval = setInterval(() => {
       const now = Date.now();
       const newSparkle = generateSparkle();
-      const updatedSparkles = sparkles.filter(sp => (now - sp.createdAt) < 2000);
+      const updatedSparkles = sparkles.filter(sp => (now - sp.createdAt) < 3000);
       setSparkles([...updatedSparkles, newSparkle]);
-    }, 200);
+    }, 150);
 
     return () => clearInterval(interval);
   }, [sparkles]);

@@ -1,6 +1,7 @@
+
 import BirthdayCountdown from '@/components/birthday-countdown';
 import Sparkles from '@/components/sparkles';
-import { Cake, Heart } from 'lucide-react';
+import { Cake, Heart, Music } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -24,6 +25,30 @@ export default function Home() {
         <div className="-mt-16 z-10 relative animate-in fade-in slide-in-from-bottom-20 duration-1000 ease-in-out">
           <BirthdayCountdown />
         </div>
+
+        <section className="w-full py-12 md:py-20 animate-in fade-in zoom-in-95 duration-1000 ease-in-out delay-500">
+          <div className="container mx-auto px-4 md:px-6">
+            <div className="max-w-3xl mx-auto bg-card/80 p-8 rounded-xl shadow-lg border border-primary/20 backdrop-blur-sm">
+              <div className="flex justify-center mb-4">
+                <Music className="w-10 h-10 text-accent" />
+              </div>
+              <h2 className="text-3xl font-headline text-primary-foreground text-center mb-4">A Little Tune for You</h2>
+              <div className="text-lg text-center text-muted-foreground space-y-4">
+                <p>
+                  Press play and enjoy a special birthday song!
+                </p>
+                <div className="flex justify-center">
+                   <audio controls autoPlay loop>
+                      {/* 
+                        Please replace this with your own audio file.
+                        For example: <source src="/happy-birthday.mp3" type="audio/mpeg" />
+                      */}
+                    </audio>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
 
         <section className="w-full py-12 md:py-20 animate-in fade-in zoom-in-95 duration-1000 ease-in-out delay-500">
           <div className="container mx-auto px-4 md:px-6">

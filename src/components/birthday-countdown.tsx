@@ -4,16 +4,16 @@
 import { useState, useEffect } from "react";
 import { Card } from "@/components/ui/card";
 
-const MEHVISH_BIRTHDAY_MONTH = 7; // August is month 7 (0-indexed: Jan=0)
-const MEHVISH_BIRTHDAY_DAY = 1;
+const MEEHU_BIRTHDAY_MONTH = 7; // August is month 7 (0-indexed: Jan=0)
+const MEEHU_BIRTHDAY_DAY = 1;
 
 const calculateTimeLeft = () => {
   const now = new Date();
   const year = now.getFullYear();
-  let nextBirthday = new Date(year, MEHVISH_BIRTHDAY_MONTH, MEHVISH_BIRTHDAY_DAY);
+  let nextBirthday = new Date(year, MEEHU_BIRTHDAY_MONTH, MEEHU_BIRTHDAY_DAY);
 
   if (now > nextBirthday) {
-    nextBirthday = new Date(year + 1, MEHVISH_BIRTHDAY_MONTH, MEHVISH_BIRTHDAY_DAY);
+    nextBirthday = new Date(year + 1, MEEHU_BIRTHDAY_MONTH, MEEHU_BIRTHDAY_DAY);
   }
 
   const difference = nextBirthday.getTime() - now.getTime();
@@ -87,7 +87,7 @@ export default function BirthdayCountdown() {
   if (!timeLeft.days && !timeLeft.hours && !timeLeft.minutes && !timeLeft.seconds) {
     return (
         <div className="text-center p-4">
-            <h3 className="text-3xl font-headline text-accent">Happy Birthday, Mehvish!</h3>
+            <h3 className="text-3xl font-headline text-accent">Happy Birthday, Meehu!</h3>
         </div>
     )
   }

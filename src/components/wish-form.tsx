@@ -105,7 +105,7 @@ export default function WishForm() {
         <CardHeader>
           <CardTitle className="font-headline text-2xl text-primary-foreground">Craft a Personal Wish</CardTitle>
           <CardDescription>
-            Or get a little help from our friendly AI to write the perfect birthday message!
+            Or get a little help from our friendly AI to write the perfect birthday message for Meehu!
           </CardDescription>
         </CardHeader>
         <CardContent className="space-y-6">

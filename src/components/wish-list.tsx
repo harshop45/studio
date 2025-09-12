@@ -5,27 +5,27 @@ import { Heart } from "lucide-react";
 const wishes = [
   {
     name: "Aisha",
-    message: "Happy Birthday, Mehvish! Hope you have a day as amazing as you are! Wishing you all the best. 🎉",
+    message: "Happy Birthday, Meehu! You're not just a friend, you're a treasure. Wishing you a day as beautiful as your heart. 🎉",
   },
   {
     name: "Zayn",
-    message: "Wishing you the happiest of birthdays! Let's celebrate soon! Can't wait to see you.",
+    message: "To my dearest Meehu, may your birthday be filled with endless joy, laughter, and unforgettable moments. Let's celebrate soon!",
   },
   {
     name: "Fatima",
-    message: "Happy birthday to my dear friend! May your day be filled with joy, laughter, and everything you wished for. ❤️",
+    message: "Happy birthday to the one who brings so much light into our lives! Meehu, your kindness and smile are contagious. ❤️",
   },
   {
     name: "Omar",
-    message: "Another year older, another year wiser! Happy birthday, Mehvish. Keep shining!",
+    message: "Another year of you is a reason for us all to celebrate! Happy birthday, Meehu. Stay amazing!",
   },
    {
     name: "AI Friend ✨",
-    message: "Wishing you a birthday that's as bright and wonderful as your smile! May your year be filled with happiness and success. 🎂🥳",
+    message: "Sending you a universe of love on your special day, Meehu! May your year ahead be as bright and wonderful as your spirit. 🎂🥳",
   },
   {
     name: "Layla",
-    message: "To many more years of friendship and fun. Happy birthday, Mehvish!",
+    message: "Here's to more adventures, more laughs, and more memories with you, Meehu. Happy birthday, bestie!",
   },
 ];
 

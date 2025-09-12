@@ -3,8 +3,8 @@ import './globals.css';
 import { Toaster } from '@/components/ui/toaster';
 
 export const metadata: Metadata = {
-  title: 'MehBirthdayWishes',
-  description: "A special birthday website for Mehvish!",
+  title: "Meehu's Birthday",
+  description: "A special birthday website for Meehu!",
   icons: {
     icon: '/favicon.ico',
   }

@@ -1,10 +1,7 @@
 import BirthdayCountdown from '@/components/birthday-countdown';
 import WishForm from '@/components/wish-form';
 import WishList from '@/components/wish-list';
-import PhotoGallery from '@/components/photo-gallery';
-import PhotoUpload from '@/components/photo-upload';
-import { PartyPopper, Gift, Camera, Heart, Cake } from 'lucide-react';
-import { Card } from '@/components/ui/card';
+import { Gift, Heart, Cake } from 'lucide-react';
 
 const Section = ({ title, icon, children }: { title: string, icon: React.ReactNode, children: React.ReactNode }) => (
   <section className="w-full max-w-5xl mx-auto py-12 px-4 md:px-6">
@@ -26,7 +23,7 @@ export default function Home() {
               <Cake className="w-16 h-16 text-accent" />
             </div>
             <h1 className="text-5xl md:text-7xl font-headline text-primary-foreground tracking-tighter mb-4">
-              Happy Birthday, Mehvish!
+              Happy Birthday, Meehu!
             </h1>
             <p className="max-w-2xl mx-auto text-muted-foreground md:text-xl">
               Counting down the moments to your special day.
@@ -47,21 +44,11 @@ export default function Home() {
             <WishList />
           </Section>
         </div>
-
-        <Section title="Share a Memory" icon={<Camera className="w-8 h-8" />}>
-          <PhotoUpload />
-        </Section>
-
-        <div className="bg-secondary/50">
-          <Section title="Photo Album" icon={<PartyPopper className="w-8 h-8" />}>
-            <PhotoGallery />
-          </Section>
-        </div>
       </main>
 
       <footer className="bg-primary/90 text-primary-foreground/80 py-6">
         <div className="container mx-auto px-4 md:px-6 text-center">
-          <p className="text-sm">Made with ❤️ for our dear friend Mehvish</p>
+          <p className="text-sm">Made with ❤️ for our dear friend Meehu</p>
         </div>
       </footer>
     </div>

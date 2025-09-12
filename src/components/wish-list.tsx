@@ -4,6 +4,11 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 const mockWishes = [
   {
+    name: 'Your Teacher',
+    wish: "Happy Birthday to the best student I have ever had the joy of teaching. Your vibrant energy and constant smile light up any room. You are more than just a student; you are a wonderful friend. Keep shining, Meehu!",
+    avatar: 'T'
+  },
+  {
     name: 'A Friend',
     wish: "Happy birthday to my bestie, Meehu! You have no idea how much your kindness has meant to me. You've shown me that there are still people out there with genuinely good hearts, and you've treated me so well. I'm so grateful for you.",
     avatar: 'F'

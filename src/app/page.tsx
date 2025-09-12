@@ -1,5 +1,5 @@
 import BirthdayCountdown from '@/components/birthday-countdown';
-import { Cake } from 'lucide-react';
+import { Cake, Heart } from 'lucide-react';
 
 export default function Home() {
   return (
@@ -22,6 +22,25 @@ export default function Home() {
         <div className="-mt-16 z-10 relative">
           <BirthdayCountdown />
         </div>
+
+        <section className="w-full py-12 md:py-20">
+          <div className="container mx-auto px-4 md:px-6">
+            <div className="max-w-3xl mx-auto bg-card/80 p-8 rounded-xl shadow-lg border border-primary/20 backdrop-blur-sm">
+              <div className="flex justify-center mb-4">
+                <Heart className="w-10 h-10 text-accent" />
+              </div>
+              <h2 className="text-3xl font-headline text-primary-foreground text-center mb-4">A Message from Your Teacher</h2>
+              <div className="text-lg text-center text-muted-foreground space-y-4">
+                <p>
+                  Happy Birthday to the best student I have ever had the joy of teaching. Your vibrant energy and constant smile light up any room.
+                </p>
+                <p>
+                  You are more than just a student; you are a wonderful friend. Keep shining, Meehu!
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
       </main>
 
       <footer className="bg-primary/90 text-primary-foreground/80 py-6 mt-12">

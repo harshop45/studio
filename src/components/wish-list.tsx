@@ -13,11 +13,6 @@ const mockWishes = [
     wish: 'Wishing you the happiest of birthdays, Meehu! May your day be as bright and wonderful as you are.',
     avatar: 'F'
   },
-  {
-    name: 'Your Pal',
-    wish: 'Happy birthday! Hope you have a day filled with cake, presents, and everything you wished for.',
-    avatar: 'P'
-  },
 ];
 
 
